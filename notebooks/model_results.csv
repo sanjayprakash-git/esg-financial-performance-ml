@@ -1,0 +1,10 @@
+Target,Model,RMSE,MAE,R2
+Sharpe_Ratio,Linear Regression,1.2161,0.9593,0.0916
+Sharpe_Ratio,Random Forest,1.2024,0.9545,0.1119
+Sharpe_Ratio,XGBoost,1.2065,0.9556,0.1059
+Annual_Return,Linear Regression,0.3943,0.2773,0.1301
+Annual_Return,Random Forest,0.3943,0.2769,0.1303
+Annual_Return,XGBoost,0.3936,0.2762,0.1334
+Jensens_Alpha,Linear Regression,0.4736,0.3407,0.1332
+Jensens_Alpha,Random Forest,0.4862,0.3373,0.0865
+Jensens_Alpha,XGBoost,0.483,0.3366,0.0984
